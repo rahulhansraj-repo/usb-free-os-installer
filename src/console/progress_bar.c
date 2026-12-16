@@ -34,7 +34,6 @@ static void format_time_remaining(const CopyProgress *progress, double bytes_per
     snprintf(text, capacity, "%u:%02u", seconds / 60, seconds % 60);
 }
 
-/* "  57%   5.2/ 9.0 GB    62 MB/s   1:01" */
 static void format_progress_details(const CopyProgress *progress, char *details, size_t capacity)
 {
     char time_remaining[16];

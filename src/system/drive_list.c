@@ -41,8 +41,6 @@ const DriveInformation *find_drive_by_letter(const DriveInformation *drives, int
     return NULL;
 }
 
-/* Prefers U:, otherwise the highest free letter from Z: down to D:.
- * "excluded" (0 for none) is a letter already planned for something else. */
 char find_free_drive_letter(char excluded)
 {
     DWORD used_letters = GetLogicalDrives();

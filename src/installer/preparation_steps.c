@@ -52,7 +52,6 @@ static void report_partition_failure(const char *error, int source_restored, cha
     else print_note(COLOR_YELLOW, "!", "Open Disk Management and extend %c: again.", source_drive);
 }
 
-/* One "Creating partition X:" row; on failure every change is undone. */
 static int create_partition_task(InstallerState *state, const PartitionPlan *plan, unsigned long long gigabytes)
 {
     char error[MESSAGE_CAPACITY];
@@ -97,7 +96,6 @@ int create_data_partition_step(InstallerState *state, const OperatingSystemInsta
     return 1;
 }
 
-/* Files too big for FAT32 go to the data partition when there is one. */
 static int copy_iso_to_setup_drives(char iso_drive, const InstallerState *state, CopyProgress *progress)
 {
     char source[4] = { iso_drive, ':', 0 };
@@ -153,7 +151,6 @@ int verify_files_step(InstallerState *state, const OperatingSystemInstaller *ins
     return verified;
 }
 
-/* Only some operating systems need their copied files changed. */
 int adapt_copied_files_step(InstallerState *state, const OperatingSystemInstaller *installer)
 {
     char error[MESSAGE_CAPACITY];

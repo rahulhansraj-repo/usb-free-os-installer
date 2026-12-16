@@ -19,8 +19,6 @@ static void describe_missing_ubuntu_file(const char *missing_file, char *reason)
     snprintf(reason, MESSAGE_CAPACITY, "%s", description);
 }
 
-/* .disk\info looks like: Ubuntu 24.04.1 LTS "Noble Numbat" - Release amd64 (20240827)
- * "Ubuntu 24.04.1 LTS ..." becomes "Ubuntu 24.04". */
 static void build_ubuntu_os_name(const char *disk_information, char *os_name, size_t capacity)
 {
     char name[20] = "Ubuntu";

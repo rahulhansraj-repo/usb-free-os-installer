@@ -1,8 +1,3 @@
-/*
- * Validating, mounting and unmounting an ISO file. Recognising what is
- * inside is done by the operating system modules.
- * Every "reason" buffer must hold MESSAGE_CAPACITY characters.
- */
 #ifndef ISO_IMAGE_H
 #define ISO_IMAGE_H
 
@@ -12,11 +7,11 @@ struct OperatingSystemInstaller;
 
 typedef struct IsoImage {
     char path[MAX_PATH];
-    char mount_letter;          /* drive letter the ISO is mounted on       */
-    int  mounted_by_installer;  /* 1 if this program mounted it             */
-    char os_name[32];           /* "Windows 11", "Ubuntu 24.04"             */
-    char details[128];          /* "Windows 11 Pro · build 26100"           */
-    char warning[128];          /* optional note shown after detection      */
+    char mount_letter;
+    int  mounted_by_installer;
+    char os_name[32];
+    char details[128];
+    char warning[128];
     unsigned long long size_bytes;
     const struct OperatingSystemInstaller *installer;
 } IsoImage;

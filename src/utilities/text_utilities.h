@@ -1,6 +1,3 @@
-/*
- * Small text helpers with no knowledge of the installer.
- */
 #ifndef TEXT_UTILITIES_H
 #define TEXT_UTILITIES_H
 

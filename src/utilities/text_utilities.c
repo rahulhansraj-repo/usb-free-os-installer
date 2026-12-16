@@ -1,7 +1,7 @@
 #include "common.h"
 #include "utilities/text_utilities.h"
 
-#define ENTRY_IDENTIFIER_LENGTH 38   /* {xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx} */
+#define ENTRY_IDENTIFIER_LENGTH 38
 
 void trim_whitespace(char *text)
 {
@@ -28,7 +28,6 @@ int contains_case_insensitive(const char *text, const char *search)
     return 0;
 }
 
-/* Shortens "a-very-long-name.iso" to "a-very...me.iso" when it is too long. */
 void shorten_text_in_middle(char *destination, size_t capacity, const char *source, int maximum_length)
 {
     int length = (int)strlen(source);
@@ -56,7 +55,6 @@ static const char *find_next_line(const char *line)
     return end ? end + 1 : NULL;
 }
 
-/* Finds "KEY=value" at the start of a line. */
 int find_key_value(const char *text, const char *key, char *value, size_t capacity)
 {
     size_t key_length = strlen(key);
@@ -84,7 +82,6 @@ static int matches_identifier_pattern(const char *start)
     return 1;
 }
 
-/* Finds the first {xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx} in the text. */
 int extract_entry_identifier(const char *text, char *identifier, size_t capacity)
 {
     if (capacity <= ENTRY_IDENTIFIER_LENGTH) return 0;

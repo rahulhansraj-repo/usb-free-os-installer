@@ -1,6 +1,3 @@
-/*
- * Shared includes and constants. Every source file includes this first.
- */
 #ifndef COMMON_H
 #define COMMON_H
 
@@ -20,7 +17,6 @@
 #define BYTES_PER_GIBIBYTE       (1024ULL * BYTES_PER_MEBIBYTE)
 #define COMMAND_OUTPUT_CAPACITY  (64 * 1024)
 
-/* Every "error" or "reason" buffer passed between modules has this size. */
 #define MESSAGE_CAPACITY         512
 
 #endif

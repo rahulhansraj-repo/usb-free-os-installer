@@ -55,7 +55,6 @@ static int check_drive_can_shrink(char drive_letter, unsigned long long partitio
     return enough_space;
 }
 
-/* Returns the drive letter, or 0 when the answer cannot be used. */
 static char ask_for_drive_letter(const DriveInformation *drives, int count, unsigned long long partition_gigabytes)
 {
     char answer[32], reason[MESSAGE_CAPACITY];

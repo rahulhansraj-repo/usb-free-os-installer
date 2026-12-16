@@ -7,7 +7,6 @@
 #include "system/partition_manager.h"
 #include "system/system_information.h"
 
-/* The operating system module that made the entries knows how to remove them. */
 static void undo_boot_entries(InstallerState *state)
 {
     if (!state->setup_entry[0] && !state->ramdisk_entry[0]) return;
@@ -16,8 +15,6 @@ static void undo_boot_entries(InstallerState *state)
     finish_task(1);
 }
 
-/* Deletes one partition the installer made, only if it still carries its
- * label, and clears its letter in the state once it is gone. */
 static int undo_partition(char *partition_drive, const char *label, char source_drive)
 {
     char error[MESSAGE_CAPACITY];
@@ -42,7 +39,6 @@ static int undo_partition(char *partition_drive, const char *label, char source_
     return 1;
 }
 
-/* The data partition sits right after the source drive, so it goes first. */
 static int undo_partitions(InstallerState *state)
 {
     int data_removed = undo_partition(&state->data_drive, state->data_label, state->source_drive);
@@ -58,7 +54,6 @@ static void undo_bitlocker_suspension(InstallerState *state)
     state->bitlocker_suspended = 0;
 }
 
-/* Keeps the state file only while something is still left to undo. */
 static void record_undo_result(const InstallerState *state, int partition_removed)
 {
     if (partition_removed) delete_installer_state();

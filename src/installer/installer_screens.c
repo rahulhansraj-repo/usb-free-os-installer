@@ -9,7 +9,6 @@
 #define LOGO_ROWS 6
 #define KEY_COLUMN_WIDTH 12
 
-/* "USB FREE" in a block font, one array per letter. */
 static const char *LETTER_U[LOGO_ROWS] = { "██╗   ██╗", "██║   ██║", "██║   ██║", "██║   ██║", "╚██████╔╝", " ╚═════╝ " };
 static const char *LETTER_S[LOGO_ROWS] = { "███████╗", "██╔════╝", "███████╗", "╚════██║", "███████║", "╚══════╝" };
 static const char *LETTER_B[LOGO_ROWS] = { "██████╗ ", "██╔══██╗", "██████╔╝", "██╔══██╗", "██████╔╝", "╚═════╝ " };
@@ -17,7 +16,6 @@ static const char *LETTER_F[LOGO_ROWS] = { "███████╗", "██�
 static const char *LETTER_R[LOGO_ROWS] = { "██████╗ ", "██╔══██╗", "██████╔╝", "██╔══██╗", "██║  ██║", "╚═╝  ╚═╝" };
 static const char *LETTER_E[LOGO_ROWS] = { "███████╗", "██╔════╝", "█████╗  ", "██╔══╝  ", "███████╗", "╚══════╝" };
 
-/* Cyan to purple, top to bottom. */
 static const int LOGO_GRADIENT[LOGO_ROWS][3] = {
     { 0, 225, 255 }, { 0, 195, 255 }, { 45, 165, 255 },
     { 95, 135, 255 }, { 145, 110, 255 }, { 190, 90, 255 }

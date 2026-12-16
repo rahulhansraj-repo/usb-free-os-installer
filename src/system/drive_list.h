@@ -1,6 +1,3 @@
-/*
- * Lists the fixed drives of this PC and finds free drive letters.
- */
 #ifndef DRIVE_LIST_H
 #define DRIVE_LIST_H
 

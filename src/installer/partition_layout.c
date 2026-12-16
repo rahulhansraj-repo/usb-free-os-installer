@@ -10,7 +10,6 @@ static unsigned long long round_up_to_gigabytes(unsigned long long bytes)
     return (bytes + BYTES_PER_GIBIBYTE - 1) / BYTES_PER_GIBIBYTE;
 }
 
-/* The ISO size rounded up, plus head-room, but never below the minimum. */
 static unsigned long long calculate_single_partition_gigabytes(unsigned long long iso_bytes)
 {
     unsigned long long gigabytes = round_up_to_gigabytes(iso_bytes) + EXTRA_PARTITION_GIGABYTES;

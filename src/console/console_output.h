@@ -1,7 +1,3 @@
-/*
- * Low-level console output: UTF-8 text, colours and cursor control.
- * Every line on screen is SCREEN_WIDTH columns wide after SCREEN_MARGIN.
- */
 #ifndef CONSOLE_OUTPUT_H
 #define CONSOLE_OUTPUT_H
 

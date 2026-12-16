@@ -18,7 +18,6 @@
 
 #define RESTART_MESSAGE_MILLISECONDS 1500
 
-/* A setup from an earlier run is still there: offer to remove it first. */
 static int offer_to_remove_earlier_setup(void)
 {
     InstallerState earlier_state;

@@ -4,14 +4,12 @@
 #include "system/system_information.h"
 #include "utilities/text_utilities.h"
 
-/* Points the firmware entry at \EFI\BOOT\BOOTX64.EFI on the setup partition. */
 static int configure_firmware_boot_entry(const char *entry, char setup_drive, char *error)
 {
     return run_bcdedit(error, "/set %s device partition=%c:", entry, setup_drive)
         && run_bcdedit(error, "/set %s path \\%s", entry, get_required_boot_file());
 }
 
-/* Copying {bootmgr} is how bcdedit creates a new firmware application entry. */
 int create_firmware_boot_entry(const char *os_name, char setup_drive,
                                char *entry, size_t entry_capacity, char *error)
 {

@@ -6,9 +6,9 @@
 int has_all_kali_setup_files(char drive_letter, char *missing_file, size_t capacity)
 {
     const char *required_files[] = {
-        ".disk\\info",              /* GRUB uses .disk to find the media */
-        "boot\\grub\\grub.cfg",     /* GRUB boot menu                    */
-        get_required_boot_file()    /* EFI loader, started by firmware   */
+        ".disk\\info",
+        "boot\\grub\\grub.cfg",
+        get_required_boot_file()
     };
 
     for (size_t index = 0; index < sizeof required_files / sizeof required_files[0]; index++) {

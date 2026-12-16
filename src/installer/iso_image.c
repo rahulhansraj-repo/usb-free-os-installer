@@ -3,7 +3,6 @@
 #include "utilities/command_runner.h"
 #include "utilities/text_utilities.h"
 
-/* The smallest supported ISO (Arch Linux) is a little over 1 GB. */
 #define MINIMUM_ISO_BYTES (512 * BYTES_PER_MEBIBYTE)
 
 static char command_output[COMMAND_OUTPUT_CAPACITY];

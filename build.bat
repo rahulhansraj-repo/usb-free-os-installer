@@ -1,5 +1,4 @@
 @echo off
-rem Builds usb_free_os_installer.exe with MSYS2 / MinGW-w64 (gcc + windres).
 setlocal enabledelayedexpansion
 cd /d "%~dp0"
 

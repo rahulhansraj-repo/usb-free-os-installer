@@ -1,28 +1,3 @@
-/*
- * USB-Free OS Installer
- * ---------------------
- * Starts Windows 10 / 11 Setup, or the Ubuntu, Kali Linux or Arch Linux
- * live system, from a partition on the internal disk, so no USB stick is
- * needed. The setup
- * entry is armed with a one-time boot, so a failed attempt just needs a
- * restart.
- *
- * Source layout
- *   src/console/    screen output and keyboard input
- *   src/utilities/  text, file and command helpers
- *   src/system/     drives, partitions, BitLocker, bcdedit, file copying
- *   src/installer/  the shared install flow and the OS interface
- *   src/windows/    everything specific to Windows ISOs
- *   src/ubuntu/     everything specific to Ubuntu ISOs
- *   src/kali/       everything specific to Kali Linux ISOs
- *   src/arch/       everything specific to Arch Linux ISOs
- *
- * Usage
- *   usb_free_os_installer.exe            run the installer
- *   usb_free_os_installer.exe --cleanup  remove the setup partition and boot entry
- *
- * Build: run build.bat
- */
 #include "common.h"
 #include "console/console_output.h"
 #include "console/console_status.h"
@@ -40,7 +15,6 @@ static int is_cleanup_requested(int argument_count, char **arguments)
     return _stricmp(arguments[1], "--cleanup") == 0 || _stricmp(arguments[1], "/cleanup") == 0;
 }
 
-/* Starts an elevated copy of this program and hands over to it. */
 static int request_administrator_rights(int cleanup_requested)
 {
     print_formatted("\n");

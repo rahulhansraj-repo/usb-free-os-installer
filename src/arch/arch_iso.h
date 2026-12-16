@@ -1,6 +1,3 @@
-/*
- * Recognises an Arch Linux ISO and reads its release from arch\version.
- */
 #ifndef ARCH_ISO_H
 #define ARCH_ISO_H
 

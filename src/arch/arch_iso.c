@@ -33,7 +33,6 @@ static int check_arch_files(const IsoImage *iso, char *reason)
     return 1;
 }
 
-/* arch\version holds the release date, e.g. "2026.12.01". */
 static void read_arch_release(char drive_letter, char *release, size_t capacity)
 {
     char path[MAX_PATH], text[64];
@@ -59,7 +58,6 @@ static void describe_arch_iso(IsoImage *iso, const char *release)
 int read_arch_iso_details(IsoImage *iso, char *reason)
 {
     char release[16];
-    /* Arch's boot loader is not signed, so it cannot start while Secure Boot is on. */
     if (!check_arch_files(iso, reason) || !check_unsigned_linux_firmware("Arch Linux", reason)) return 0;
     read_arch_release(iso->mount_letter, release, sizeof release);
     describe_arch_iso(iso, release);

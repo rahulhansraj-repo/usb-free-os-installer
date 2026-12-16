@@ -11,7 +11,7 @@ typedef struct {
     CopyProgress *progress;
     CopyProgressListener listener;
     const CopyTargets *targets;
-    size_t source_root_length;      /* to rebuild relative paths */
+    size_t source_root_length;
 } CopyJob;
 
 typedef struct {
@@ -22,7 +22,6 @@ typedef struct {
 
 typedef void (*FileSizeVisitor)(unsigned long long size, void *context);
 
-/* Skips "." and "..", and links, which could loop back on themselves. */
 static int is_navigation_entry(const WIN32_FIND_DATAA *entry)
 {
     return strcmp(entry->cFileName, ".") == 0 || strcmp(entry->cFileName, "..") == 0
@@ -39,14 +38,12 @@ static unsigned long long get_entry_size(const WIN32_FIND_DATAA *entry)
     return ((unsigned long long)entry->nFileSizeHigh << 32) | entry->nFileSizeLow;
 }
 
-/* Returns 0 when the joined path would not fit. */
 static int join_path(const char *folder, const char *name, char *path, size_t capacity)
 {
     int length = snprintf(path, capacity, "%s\\%s", folder, name);
     return length > 0 && (size_t)length < capacity;
 }
 
-/* Calls visit() with the size of every file under the folder. */
 static void visit_file_sizes(const char *folder, FileSizeVisitor visit, void *context)
 {
     char pattern[MAX_PATH], subfolder[MAX_PATH];
@@ -134,7 +131,7 @@ static int copy_single_file(const char *source, const char *destination, unsigne
                  source, (unsigned long)GetLastError());
         return 0;
     }
-    SetFileAttributesA(destination, FILE_ATTRIBUTE_NORMAL);   /* ISO files are read-only */
+    SetFileAttributesA(destination, FILE_ATTRIBUTE_NORMAL);
     job->progress->finished_files_bytes += size;
     job->progress->copied_bytes = job->progress->finished_files_bytes;
     job->progress->copied_files++;
@@ -146,7 +143,6 @@ static int is_large_file(const CopyJob *job, unsigned long long size)
     return job->targets->large_file_destination && size > job->targets->large_file_threshold;
 }
 
-/* Creates every folder in the path up to the file name, e.g. "V:\live". */
 static int create_parent_folders(const char *path)
 {
     char folder[MAX_PATH];
@@ -159,7 +155,6 @@ static int create_parent_folders(const char *path)
     return 1;
 }
 
-/* Copies a file to the large-file destination at the same relative path. */
 static int copy_large_file(const char *source, unsigned long long size, CopyJob *job)
 {
     char destination[MAX_PATH];

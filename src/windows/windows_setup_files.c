@@ -3,7 +3,6 @@
 #include "system/system_information.h"
 #include "utilities/file_utilities.h"
 
-/* Windows images come as install.wim or, in smaller ISOs, install.esd. */
 int find_windows_install_image(char drive_letter, char *path, size_t capacity)
 {
     snprintf(path, capacity, "%c:\\sources\\install.wim", drive_letter);

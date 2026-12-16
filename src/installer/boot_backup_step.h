@@ -1,7 +1,3 @@
-/*
- * Backs up the boot configuration before any operating system module
- * changes it.
- */
 #ifndef BOOT_BACKUP_STEP_H
 #define BOOT_BACKUP_STEP_H
 

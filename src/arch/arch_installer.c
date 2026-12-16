@@ -7,21 +7,18 @@
 #include "installer/installer_state.h"
 #include "installer/iso_image.h"
 
-/* FAT32 labels are at most 11 characters; the boot entries search for this label. */
 static void build_arch_partition_label(const IsoImage *iso, char *label, size_t capacity)
 {
     (void)iso;
     snprintf(label, capacity, "ARCH_LIVE");
 }
 
-/* Arch is installed from the live system with the archinstall script. */
 static void build_arch_final_tips(const InstallerState *state, char *first_tip, char *second_tip, size_t capacity)
 {
     snprintf(first_tip, capacity, "Only the next restart opens %s.", state->os_name);
     snprintf(second_tip, capacity, "Run archinstall there; keep the %s drive.", state->setup_label);
 }
 
-/* Arch boots like Ubuntu and Kali, after its boot entries are adapted. */
 const OperatingSystemInstaller ARCH_INSTALLER = {
     .family_key            = "arch",
     .file_system           = "FAT32",

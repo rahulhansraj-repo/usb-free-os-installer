@@ -1,6 +1,3 @@
-/*
- * Framed boxes drawn with box-drawing characters.
- */
 #ifndef CONSOLE_BOX_H
 #define CONSOLE_BOX_H
 

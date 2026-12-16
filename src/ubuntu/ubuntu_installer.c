@@ -6,7 +6,6 @@
 #include "ubuntu/ubuntu_iso.h"
 #include "ubuntu/ubuntu_setup_files.h"
 
-/* FAT32 labels are at most 11 characters. */
 static void build_ubuntu_partition_label(const IsoImage *iso, char *label, size_t capacity)
 {
     (void)iso;
@@ -19,7 +18,6 @@ static void build_ubuntu_final_tips(const InstallerState *state, char *first_tip
     snprintf(second_tip, capacity, "Pick Install alongside; keep the %s drive.", state->setup_label);
 }
 
-/* Ubuntu boots through a firmware entry armed with BootNext. */
 const OperatingSystemInstaller UBUNTU_INSTALLER = {
     .family_key            = "ubuntu",
     .file_system           = "FAT32",

@@ -43,7 +43,6 @@ int is_uefi_firmware(void)
     return firmware_type == FirmwareTypeUefi;
 }
 
-/* Confirm-SecureBootUEFI fails on BIOS PCs, which have no Secure Boot. */
 int is_secure_boot_enabled(void)
 {
     char output[512], value[16];

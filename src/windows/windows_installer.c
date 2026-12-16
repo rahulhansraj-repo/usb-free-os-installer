@@ -8,7 +8,6 @@
 #include "windows/windows_iso.h"
 #include "windows/windows_setup_files.h"
 
-/* "Windows 11" becomes "WIN11_SETUP". */
 static void build_windows_partition_label(const IsoImage *iso, char *label, size_t capacity)
 {
     const char *version = strrchr(iso->os_name, ' ');

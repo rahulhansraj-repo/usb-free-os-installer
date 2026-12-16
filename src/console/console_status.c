@@ -19,7 +19,6 @@ void print_section_header(int step_number, const char *title)
     print_formatted(COLOR_RESET "\n\n");
 }
 
-/* Prints "label ··········· " and leaves room for a 6-column tag. */
 void print_row_label(const char *label)
 {
     int dots = SCREEN_WIDTH - visible_length(label) - STATUS_TAG_WIDTH - 2;
@@ -28,7 +27,6 @@ void print_row_label(const char *label)
     print_formatted(COLOR_RESET " ");
 }
 
-/* Prints "label ··········· value" with the value right-aligned. */
 void print_row_value(const char *label, const char *color, const char *value)
 {
     int dots = SCREEN_WIDTH - visible_length(label) - visible_length(value) - 2;
@@ -48,7 +46,6 @@ static void print_note_line(const char *color, const char *symbol, const char *l
     print_formatted(" %s%s" COLOR_RESET "\n", color, line);
 }
 
-/* Prints an indented note, word-wrapped to the screen width. */
 void print_note(const char *color, const char *symbol, const char *format, ...)
 {
     char text[2048], line[1024] = "";

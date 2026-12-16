@@ -5,9 +5,8 @@
 #define STATE_TEXT_CAPACITY 4096
 
 #define STATE_FOLDER_NAME        "UsbFreeInstaller"
-#define LEGACY_STATE_FOLDER_NAME "UsblessOsInstaller" /* used briefly while the app had another name */
+#define LEGACY_STATE_FOLDER_NAME "UsblessOsInstaller"
 
-/* C:\ProgramData\<folder_name>\state.txt */
 static void build_state_file_path_in(const char *folder_name, char *path, size_t capacity)
 {
     char program_data[MAX_PATH] = "C:\\ProgramData";
@@ -58,7 +57,6 @@ static int read_state_file(char *text, size_t capacity)
     char path[MAX_PATH];
     build_state_file_path(path, sizeof path);
     if (read_state_file_at(path, text, capacity)) return 1;
-    /* A setup made by the briefly renamed app is still found, so it can be undone. */
     build_state_file_path_in(LEGACY_STATE_FOLDER_NAME, path, sizeof path);
     return read_state_file_at(path, text, capacity);
 }

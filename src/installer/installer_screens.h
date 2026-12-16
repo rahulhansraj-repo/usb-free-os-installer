@@ -1,6 +1,3 @@
-/*
- * Full screens and panels shown by the installer.
- */
 #ifndef INSTALLER_SCREENS_H
 #define INSTALLER_SCREENS_H
 

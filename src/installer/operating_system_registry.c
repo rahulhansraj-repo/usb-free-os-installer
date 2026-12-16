@@ -5,7 +5,6 @@
 #include "ubuntu/ubuntu_installer.h"
 #include "windows/windows_installer.h"
 
-/* Every supported operating system. Add new modules here. */
 static const OperatingSystemInstaller *const SUPPORTED_INSTALLERS[] = {
     &WINDOWS_INSTALLER,
     &UBUNTU_INSTALLER,
@@ -22,7 +21,6 @@ const OperatingSystemInstaller *find_installer_for_iso(char drive_letter)
     return NULL;
 }
 
-/* State files from before Ubuntu support have no family: they are Windows. */
 const OperatingSystemInstaller *find_installer_by_family(const char *family_key)
 {
     for (size_t index = 0; index < SUPPORTED_INSTALLER_COUNT; index++)

@@ -1,7 +1,3 @@
-/*
- * Recognises an Ubuntu (or Ubuntu flavour) ISO and reads its version
- * from .disk\info.
- */
 #ifndef UBUNTU_ISO_H
 #define UBUNTU_ISO_H
 

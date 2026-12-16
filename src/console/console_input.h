@@ -1,6 +1,3 @@
-/*
- * Reading answers from the keyboard.
- */
 #ifndef CONSOLE_INPUT_H
 #define CONSOLE_INPUT_H
 

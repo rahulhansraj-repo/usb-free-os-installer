@@ -1,6 +1,3 @@
-/*
- * Recognises a Windows 10/11 ISO and reads its version with DISM.
- */
 #ifndef WINDOWS_ISO_H
 #define WINDOWS_ISO_H
 

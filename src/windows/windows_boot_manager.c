@@ -9,7 +9,6 @@ static const char *get_windows_loader_name(void)
     return is_uefi_firmware() ? "winload.efi" : "winload.exe";
 }
 
-/* Tells the RAM disk where boot.sdi is. */
 static int configure_windows_ramdisk_entry(const char *entry, char setup_drive, char *error)
 {
     return run_bcdedit(error, "/set %s ramdisksdidevice partition=%c:", entry, setup_drive)
@@ -24,7 +23,6 @@ int create_windows_ramdisk_entry(const char *os_name, char setup_drive,
     return configure_windows_ramdisk_entry(entry, setup_drive, error);
 }
 
-/* Points the entry at boot.wim on the setup partition and starts it as WinPE. */
 static int configure_windows_setup_entry(const char *entry, char setup_drive, const char *ramdisk_entry, char *error)
 {
     char device[256];

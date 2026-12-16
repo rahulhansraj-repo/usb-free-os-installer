@@ -23,7 +23,6 @@ static void describe_missing_kali_file(const char *missing_file, char *reason)
     snprintf(reason, MESSAGE_CAPACITY, "%s", description);
 }
 
-/* Files over 4 GB are fine: they go to the NTFS data partition. */
 static int check_kali_files(const IsoImage *iso, char *reason)
 {
     char missing_file[MAX_PATH];
@@ -38,7 +37,6 @@ static int check_kali_files(const IsoImage *iso, char *reason)
     return 1;
 }
 
-/* Finds the release number, e.g. "2026.2" in "Kali GNU/Linux Rolling 2026.2 ...". */
 static void build_kali_os_name(const char *disk_information, char *os_name, size_t capacity)
 {
     for (const char *cursor = disk_information; *cursor; cursor++) {
@@ -54,7 +52,6 @@ static void build_kali_os_name(const char *disk_information, char *os_name, size
 int read_kali_iso_details(IsoImage *iso, char *reason)
 {
     char disk_information[DISK_INFORMATION_CAPACITY];
-    /* Kali's kernel is not signed, so it cannot start while Secure Boot is on. */
     if (!check_kali_files(iso, reason) || !check_unsigned_linux_firmware("Kali", reason)) return 0;
     read_disk_information(iso->mount_letter, disk_information, sizeof disk_information);
     build_kali_os_name(disk_information, iso->os_name, sizeof iso->os_name);

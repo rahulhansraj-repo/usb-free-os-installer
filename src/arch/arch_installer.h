@@ -1,6 +1,3 @@
-/*
- * Arch Linux support, plugged into the shared install flow.
- */
 #ifndef ARCH_INSTALLER_H
 #define ARCH_INSTALLER_H
 

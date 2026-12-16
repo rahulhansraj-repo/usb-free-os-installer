@@ -6,7 +6,6 @@
 #include "kali/kali_iso.h"
 #include "kali/kali_setup_files.h"
 
-/* FAT32 labels are at most 11 characters. */
 static void build_kali_partition_label(const IsoImage *iso, char *label, size_t capacity)
 {
     (void)iso;
@@ -22,8 +21,6 @@ static void build_kali_final_tips(const InstallerState *state, char *first_tip, 
         snprintf(second_tip, capacity, "Choose Live or Install; keep the %s drive.", state->setup_label);
 }
 
-/* Kali boots like Ubuntu: a firmware entry armed with BootNext. Its live
- * system file can be over 4 GB, so that file may go to an NTFS partition. */
 const OperatingSystemInstaller KALI_INSTALLER = {
     .family_key            = "kali",
     .file_system           = "FAT32",

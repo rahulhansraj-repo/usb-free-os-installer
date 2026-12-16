@@ -4,10 +4,8 @@
 
 #define BOOT_FILE_CAPACITY (64 * 1024)
 
-/* Kernel parameters that tell archiso where its live media is. */
 static const char *MEDIA_PARAMETERS[] = { "archisosearchuuid=", "archisolabel=", "archisodevice=" };
 
-/* Where archiso keeps its boot menus (systemd-boot and GRUB). */
 static const char *BOOT_CONFIGURATION_FOLDERS[] = { "loader\\entries", "boot\\grub", "EFI\\BOOT" };
 static const char *BOOT_CONFIGURATION_PATTERNS[] = { "*.conf", "*.cfg" };
 
@@ -22,7 +20,6 @@ static int is_parameter_boundary(char character)
         || character == '"' || character == '\'' || character == 0;
 }
 
-/* Length of the media parameter name starting at "text", or 0. */
 static size_t match_media_parameter(const char *text, const char *line_start)
 {
     if (text > line_start && !is_parameter_boundary(text[-1])) return 0;
@@ -39,7 +36,6 @@ static const char *skip_parameter_value(const char *text)
     return text;
 }
 
-/* Returns the number of replacements, or -1 if the result does not fit. */
 static int replace_media_parameters(const char *text, const char *label, char *output, size_t capacity)
 {
     char replacement[64];
@@ -93,7 +89,7 @@ static int adapt_boot_configuration_folder(char setup_drive, const char *folder,
 
     snprintf(search_pattern, sizeof search_pattern, "%c:\\%s\\%s", setup_drive, folder, pattern);
     HANDLE search = FindFirstFileA(search_pattern, &entry);
-    if (search == INVALID_HANDLE_VALUE) return 1;   /* this boot loader is not used */
+    if (search == INVALID_HANDLE_VALUE) return 1;
     do {
         if (entry.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) continue;
         int length = snprintf(path, sizeof path, "%c:\\%s\\%s", setup_drive, folder, entry.cFileName);

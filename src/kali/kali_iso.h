@@ -1,6 +1,3 @@
-/*
- * Recognises a Kali Linux Live ISO and reads its version from .disk\info.
- */
 #ifndef KALI_ISO_H
 #define KALI_ISO_H
 

@@ -42,7 +42,6 @@ static const char *skip_escape_sequence(const char *text)
     return *text ? text + 1 : text;
 }
 
-/* Number of screen columns a UTF-8 string with colour codes takes. */
 int visible_length(const char *text)
 {
     int columns = 0;
@@ -71,7 +70,6 @@ static void strip_escape_sequences(char *text)
     *write = 0;
 }
 
-/* Writes UTF-16 to the console so box characters show on any code page. */
 static void write_to_console_window(const char *text)
 {
     wchar_t wide_text[OUTPUT_BUFFER_CAPACITY];

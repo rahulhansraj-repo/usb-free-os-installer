@@ -57,6 +57,7 @@ static int read_state_file(char *text, size_t capacity)
     char path[MAX_PATH];
     build_state_file_path(path, sizeof path);
     if (read_state_file_at(path, text, capacity)) return 1;
+
     build_state_file_path_in(LEGACY_STATE_FOLDER_NAME, path, sizeof path);
     return read_state_file_at(path, text, capacity);
 }

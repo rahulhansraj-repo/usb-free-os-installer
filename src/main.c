@@ -2,9 +2,9 @@
 #include "console/console_output.h"
 #include "console/console_status.h"
 #include "console/console_input.h"
-#include "installer/cleanup_workflow.h"
+#include "installer/workflows/cleanup_workflow.h"
 #include "installer/installer_screens.h"
-#include "installer/installer_workflow.h"
+#include "installer/workflows/installer_workflow.h"
 #include "system/system_information.h"
 
 #define HANDOVER_MESSAGE_MILLISECONDS 1500

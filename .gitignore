@@ -1,6 +1,4 @@
+build/
 *.exe
 *.o
-
-prompt.txt
-
-make_icon.py
+tools/make_icon.py

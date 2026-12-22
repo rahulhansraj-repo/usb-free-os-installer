@@ -4,7 +4,7 @@
 #include "installer/installer_state.h"
 #include "installer/iso_image.h"
 #include "installer/partition_layout.h"
-#include "system/drive_list.h"
+#include "system/disk/drive_list.h"
 
 void show_banner(int is_administrator);
 void show_detected_operating_system(const IsoImage *iso);

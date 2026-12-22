@@ -1,9 +1,9 @@
 #include "common.h"
 #include "installer/installer_settings.h"
-#include "installer/operating_system_installer.h"
+#include "operating_systems/operating_system_installer.h"
 #include "installer/partition_layout.h"
-#include "system/drive_list.h"
-#include "system/file_copier.h"
+#include "system/disk/drive_list.h"
+#include "system/files/file_copier.h"
 
 static unsigned long long round_up_to_gigabytes(unsigned long long bytes)
 {

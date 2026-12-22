@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 762 411" font-family="Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="17" role="img" aria-label="The installer preparing an Ubuntu installation">
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E1FF"/><stop offset=".5" stop-color="#5F87FF"/><stop offset="1" stop-color="#BE5AFF"/></linearGradient></defs><rect x="1" y="1" width="760" height="409" rx="14" fill="#0C111D" stroke="url(#brand)" stroke-width="2"/>
+<circle cx="26" cy="25" r="6" fill="#FF5F57"/><circle cx="46" cy="25" r="6" fill="#FEBC2E"/><circle cx="66" cy="25" r="6" fill="#28C840"/>
+<text x="381.0" y="31" text-anchor="middle" font-size="15" fill="#8C99B3" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">USB-Free OS Installer</text><path d="M2 48H760" stroke="#1E293F"/>
+<text x="38.0" y="78" fill="#22D3EE" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text x="48.4" y="78" fill="#22D3EE" font-weight="700" textLength="208.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> STEP 3/4 · PREPARE </text>
+<text x="256.4" y="78" fill="#38445C" textLength="468.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">─────────────────────────────────────────────</text>
+<text x="38.0" y="128" fill="#7A869C" textLength="31.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">┌─ </text>
+<text x="69.2" y="128" fill="#E6EDF7" font-weight="700" textLength="72.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Summary</text>
+<text x="152.4" y="128" fill="#7A869C" textLength="572.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">──────────────────────────────────────────────────────┐</text>
+<text x="38.0" y="153" fill="#7A869C" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="58.8" y="153" fill="#7A869C" textLength="62.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">System</text>
+<text x="183.6" y="153" fill="#E6EDF7" textLength="364.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Ubuntu 26.04 LTS &quot;Resolute Raccoon&quot;</text>
+<text x="714.0" y="153" fill="#7A869C" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="38.0" y="178" fill="#7A869C" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="58.8" y="178" fill="#7A869C" textLength="104.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Space from</text>
+<text x="183.6" y="178" fill="#E6EDF7" textLength="114.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:  →  9 GB</text>
+<text x="714.0" y="178" fill="#7A869C" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="38.0" y="203" fill="#7A869C" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="58.8" y="203" fill="#7A869C" textLength="93.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">New drive</text>
+<text x="183.6" y="203" fill="#E6EDF7" textLength="156.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">U:  UBUNTU_LIVE</text>
+<text x="714.0" y="203" fill="#7A869C" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="38.0" y="228" fill="#7A869C" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="58.8" y="228" fill="#7A869C" textLength="41.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Boot</text>
+<text x="183.6" y="228" fill="#E6EDF7" textLength="291.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Next restart only (one-time)</text>
+<text x="714.0" y="228" fill="#7A869C" textLength="10.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="38.0" y="253" fill="#7A869C" textLength="686.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">└────────────────────────────────────────────────────────────────┘</text>
+<text x="38.0" y="303" fill="#E6EDF7" textLength="249.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Checking BitLocker on C:</text>
+<text x="298.0" y="303" fill="#46536D" textLength="353.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">··································</text>
+<text x="662.0" y="303" fill="#4ADE80" font-weight="700" textLength="62.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[ OFF]</text>
+<text x="38.0" y="328" fill="#E6EDF7" textLength="218.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Creating partition U:</text>
+<text x="266.8" y="328" fill="#46536D" textLength="384.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">·····································</text>
+<text x="662.0" y="328" fill="#4ADE80" font-weight="700" textLength="62.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[ OK ]</text>
+<text x="58.8" y="353" fill="#7A869C" textLength="301.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">└─ UBUNTU_LIVE · FAT32 · 9 GB</text>
+<text x="38.0" y="378" fill="#4ADE80" textLength="197.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███████████████████</text>
+<text x="235.6" y="378" fill="#33405A" textLength="93.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">░░░░░░░░░</text>
+<text x="329.2" y="378" fill="#E6EDF7" font-weight="700" textLength="395.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">   68%   4.3/ 6.3 GB   212 MB/s   0:09</text></svg>

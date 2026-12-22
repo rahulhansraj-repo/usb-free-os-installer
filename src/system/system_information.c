@@ -51,6 +51,14 @@ int is_secure_boot_enabled(void)
     return find_key_value(output, "SECUREBOOT", value, sizeof value) && atoi(value) == 1;
 }
 
+int is_running_on_battery(int *charge_percent)
+{
+    SYSTEM_POWER_STATUS power;
+    if (!GetSystemPowerStatus(&power) || power.ACLineStatus != 0) return 0;
+    *charge_percent = power.BatteryLifePercent <= 100 ? power.BatteryLifePercent : 0;
+    return 1;
+}
+
 static int is_processor_arm64(void)
 {
     SYSTEM_INFO system_info;

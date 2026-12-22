@@ -8,7 +8,7 @@ struct OperatingSystemInstaller;
 typedef struct IsoImage {
     char path[MAX_PATH];
     char mount_letter;
-    int  mounted_by_installer;
+    HANDLE mount_handle;
     char os_name[32];
     char details[128];
     char warning[128];

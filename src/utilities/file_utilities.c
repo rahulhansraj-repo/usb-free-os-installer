@@ -27,6 +27,17 @@ int drive_has_folder(char drive_letter, const char *relative_path)
     return folder_exists(path);
 }
 
+int drive_has_all_files(char drive_letter, const char *const *relative_paths, size_t count,
+                        char *missing_file, size_t capacity)
+{
+    for (size_t index = 0; index < count; index++) {
+        if (drive_has_file(drive_letter, relative_paths[index])) continue;
+        snprintf(missing_file, capacity, "%s", relative_paths[index]);
+        return 0;
+    }
+    return 1;
+}
+
 int read_text_file(const char *path, char *text, size_t capacity)
 {
     FILE *file = fopen(path, "rb");

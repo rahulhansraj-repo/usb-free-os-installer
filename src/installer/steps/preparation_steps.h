@@ -1,0 +1,22 @@
+#ifndef PREPARATION_STEPS_H
+#define PREPARATION_STEPS_H
+
+#include "installer/installer_state.h"
+#include "installer/iso_image.h"
+#include "operating_systems/operating_system_installer.h"
+#include "installer/partition_layout.h"
+
+int pause_bitlocker_step(InstallerState *state);
+int create_partition_step(InstallerState *state, const OperatingSystemInstaller *installer,
+                          const PartitionLayout *layout);
+
+int create_data_partition_step(InstallerState *state, const OperatingSystemInstaller *installer,
+                               const PartitionLayout *layout);
+
+int copy_files_step(InstallerState *state, const IsoImage *iso);
+
+int verify_files_step(InstallerState *state, const IsoImage *iso);
+int adapt_copied_files_step(InstallerState *state, const OperatingSystemInstaller *installer);
+int configure_boot_step(InstallerState *state, const OperatingSystemInstaller *installer);
+
+#endif

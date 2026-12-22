@@ -15,31 +15,31 @@
 </p>
 
 <p align="center">
-  <a href="#-see-it-work">Preview</a> &nbsp;•&nbsp;
-  <a href="#-supported-systems">Supported systems</a> &nbsp;•&nbsp;
-  <a href="#-how-it-works">How it works</a>
+  <a href="#see-it-work">Preview</a> &nbsp;•&nbsp;
+  <a href="#supported-systems">Supported systems</a> &nbsp;•&nbsp;
+  <a href="#how-it-works">How it works</a>
 </p>
 
 ---
 
-## 🎬 See it work
+## See it work
 
 <p align="center">
   <img src="assets/preview.svg" alt="The installer creating a partition and copying the files" width="760">
 </p>
 
-## ⚡ From manual steps to automated
+## From manual steps to automated
 
 Installing an operating system usually means finding a USB stick, erasing it, and writing the ISO to it. It can be done without one, but only by hand, and one wrong command can leave a PC that does not start properly.
 
 | | By hand | With this app |
 |---|---|---|
-| 💾 **Make space** | Shrink, create and format in Disk Management | Pick a drive |
-| 📦 **Copy the files** | Extract the ISO and hope nothing is missing | Copied, then compared with the ISO byte by byte |
-| ⚙️ **Set up booting** | A dozen `bcdedit` commands with long IDs | Done for you, after a backup |
-| ↩️ **If something fails** | Repair it yourself | Can undo its own changes |
+| **Make space** | Shrink, create and format in Disk Management | Pick a drive |
+| **Copy the files** | Extract the ISO and hope nothing is missing | Copied, then compared with the ISO byte by byte |
+| **Set up booting** | A dozen `bcdedit` commands with long IDs | Done for you, after a backup |
+| **If something fails** | Repair it yourself | Can undo its own changes |
 
-## 💻 Supported systems
+## Supported systems
 
 | System | ISO to use | Secure Boot | Status |
 |---|---|---|---|
@@ -51,7 +51,7 @@ Installing an operating system usually means finding a USB stick, erasing it, an
 | ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) | Live | On or off | ✅ Working |
 | ![Fedora](https://img.shields.io/badge/Fedora-3C6EB4?style=flat-square&logo=fedora&logoColor=white) | Live | On or off | ✅ Working |
 
-## 🔄 How it works
+## How it works
 
 ```mermaid
 flowchart LR
@@ -76,13 +76,13 @@ flowchart LR
 
 **The key idea is the one-time boot.** The setup is used for the next restart only, and the normal boot order is never changed. If the setup does not start, restarting brings back your normal Windows.
 
-## 🛡️ Built to be safe
+## Built to be safe
 
-- 🔍 **Checks first.** The ISO, processor type, Secure Boot and free space are checked before the disk is changed.
-- ✅ **Verifies every file.** Each copied file is read back from the disk and compared with the ISO.
-- ↩️ **Cleans up after itself.** `--cleanup` removes the setup partition and boot entry, and gives the space back.
-- 🔐 **Handles BitLocker.** Protection is paused for two restarts, then turns itself back on.
-- 🔋 **Watches the battery.** It warns you before changing a drive on battery power.
+- **Checks first.** The ISO, processor type, Secure Boot and free space are checked before the disk is changed.
+- **Verifies every file.** Each copied file is read back from the disk and compared with the ISO.
+- **Cleans up after itself.** `--cleanup` removes the setup partition and boot entry, and gives the space back.
+- **Handles BitLocker.** Protection is paused for two restarts, then turns itself back on.
+- **Watches the battery.** It warns you before changing a drive on battery power.
 
 ---
 

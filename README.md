@@ -17,9 +17,7 @@
 <p align="center">
   <a href="#-see-it-work">Preview</a> &nbsp;•&nbsp;
   <a href="#-supported-systems">Supported systems</a> &nbsp;•&nbsp;
-  <a href="#-how-it-works">How it works</a> &nbsp;•&nbsp;
-  <a href="#-get-started">Get started</a> &nbsp;•&nbsp;
-  <a href="#-inside-the-code">Inside the code</a>
+  <a href="#-how-it-works">How it works</a>
 </p>
 
 ---
@@ -86,10 +84,7 @@ flowchart LR
 - 🔐 **Handles BitLocker.** Protection is paused for two restarts, then turns itself back on.
 - 🔋 **Watches the battery.** It warns you before changing a drive on battery power.
 
-> [!WARNING]
-> This app changes disk partitions. Back up your important files first.
-
-## 🚀 Get started
+---
 
 **Build it** with [MSYS2](https://www.msys2.org/) (UCRT64 GCC):
 
@@ -110,32 +105,6 @@ build\usb_free_os_installer.exe
 ```bat
 build\usb_free_os_installer.exe --cleanup
 ```
-
-## 🧩 Inside the code
-
-About 4,300 lines of C in 64 small modules, using only what Windows already includes.
-
-```text
-src/
-├── main.c
-├── console/              Screen, colours and progress bar
-├── installer/
-│   ├── steps/            Select ISO, select drive, prepare
-│   ├── workflows/        The install and cleanup flows
-│   └── cleanup/          Undo and leftover removal
-├── operating_systems/    One folder per supported system
-├── system/
-│   ├── disk/             Partitions, ISO mounting, BitLocker
-│   ├── files/            Copying and comparing
-│   └── boot/             Boot entries
-└── utilities/            Text, file and command helpers
-```
-
-**What it demonstrates**
-
-- **Open for extension.** Every operating system implements one shared [interface](src/operating_systems/operating_system_installer.h), so adding another means a new folder and one line in the [registry](src/operating_systems/operating_system_registry.c).
-- **Clear separation.** Copying files knows nothing about the screen; it only reports progress to whoever is listening.
-- **Low-level Windows work.** Partitions, UEFI boot entries, boot configuration, virtual disks and unbuffered disk reads.
 
 ---
 

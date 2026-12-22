@@ -39,7 +39,7 @@ Installing an operating system usually means finding a USB stick, erasing it, an
 | 💾 **Make space** | Shrink, create and format in Disk Management | Pick a drive |
 | 📦 **Copy the files** | Extract the ISO and hope nothing is missing | Copied, then compared with the ISO byte by byte |
 | ⚙️ **Set up booting** | A dozen `bcdedit` commands with long IDs | Done for you, after a backup |
-| ↩️ **If something fails** | Repair it yourself | Undoes its own changes |
+| ↩️ **If something fails** | Repair it yourself | Can undo its own changes |
 
 ## 💻 Supported systems
 
@@ -57,26 +57,9 @@ The Linux systems need a UEFI PC. Windows also works on older BIOS PCs.
 
 ## 🔄 How it works
 
-```mermaid
-flowchart LR
-    A([💿 ISO file]) --> B[Detect the<br/>system]
-    B --> C[Shrink a drive<br/>and add a partition]
-    C --> D[Copy and<br/>compare files]
-    D --> E[Set a<br/>one-time boot]
-    E --> F([🔁 Restart<br/>into setup])
-    C -. fails .-> U[[Undo changes]]
-    D -. fails .-> U
-    E -. fails .-> U
-
-    classDef start fill:#0E7490,stroke:#22D3EE,color:#fff
-    classDef step fill:#3730A3,stroke:#818CF8,color:#fff
-    classDef finish fill:#7E22CE,stroke:#D8B4FE,color:#fff
-    classDef undo fill:#7F1D1D,stroke:#FCA5A5,color:#fff
-    class A start
-    class B,C,D,E step
-    class F finish
-    class U undo
-```
+<p align="center">
+  <img src="assets/how-it-works.svg" alt="Choose ISO, make space, copy and compare, one-time boot, restart. If a step fails, the app can undo its own changes." width="100%">
+</p>
 
 **The key idea is the one-time boot.** The setup is used for the next restart only, and the normal boot order is never changed. If the setup does not start, restarting brings back your normal Windows.
 

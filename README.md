@@ -57,9 +57,26 @@ The Linux systems need a UEFI PC. Windows also works on older BIOS PCs.
 
 ## 🔄 How it works
 
-<p align="center">
-  <img src="assets/how-it-works.svg" alt="Choose ISO, make space, copy and compare, one-time boot, restart. If a step fails, the app can undo its own changes." width="100%">
-</p>
+```mermaid
+flowchart LR
+    A([💿 ISO file]) --> B[Detect the<br/>system]
+    B --> C[Shrink a drive<br/>and add a partition]
+    C --> D[Copy and<br/>compare files]
+    D --> E[Set a<br/>one-time boot]
+    E --> F([🔁 Restart<br/>into setup])
+    C -. fails .-> U[[Undo changes]]
+    D -. fails .-> U
+    E -. fails .-> U
+
+    classDef start fill:#0E7490,stroke:#22D3EE,color:#fff
+    classDef step fill:#3730A3,stroke:#818CF8,color:#fff
+    classDef finish fill:#7E22CE,stroke:#D8B4FE,color:#fff
+    classDef undo fill:#7F1D1D,stroke:#FCA5A5,color:#fff
+    class A start
+    class B,C,D,E step
+    class F finish
+    class U undo
+```
 
 **The key idea is the one-time boot.** The setup is used for the next restart only, and the normal boot order is never changed. If the setup does not start, restarting brings back your normal Windows.
 

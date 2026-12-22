@@ -1,15 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" role="img" aria-label="USB-Free OS Installer: install Windows or Linux without a USB drive">
-<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E1FF"/><stop offset=".5" stop-color="#5F87FF"/><stop offset="1" stop-color="#BE5AFF"/></linearGradient>
-<linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1226"/><stop offset="1" stop-color="#170F2E"/></linearGradient>
-<radialGradient id="glow"><stop offset="0" stop-color="#5F87FF" stop-opacity=".38"/><stop offset="1" stop-color="#5F87FF" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8FA7D9" fill-opacity=".16"/></pattern></defs>
-<style>.drop{animation:drop 2.4s ease-in-out infinite}@keyframes drop{0%,100%{transform:translateY(-7px)}50%{transform:translateY(7px)}}@media (prefers-reduced-motion:reduce){.drop{animation:none}}</style>
-<rect x="1.5" y="1.5" width="1197" height="397" rx="24" fill="url(#back)"/><rect x="1.5" y="1.5" width="1197" height="397" rx="24" fill="url(#dots)"/>
-<circle cx="975" cy="165" r="230" fill="url(#glow)"/><rect x="1.5" y="1.5" width="1197" height="397" rx="24" fill="none" stroke="url(#brand)" stroke-width="3"/>
-<text x="66" y="150" font-size="104" font-weight="800" letter-spacing="1" fill="url(#brand)">USB FREE</text>
-<text x="72" y="196" font-size="27" font-weight="600" letter-spacing="13" fill="#F4F7FF">OS INSTALLER</text>
-<text x="72" y="252" font-size="23" fill="#A9B8D6">Install Windows or Linux straight from your PC. No USB drive.</text>
-<g transform="translate(70 306)"><rect width="166" height="34" rx="17" fill="#38BDF8" fill-opacity=".10" stroke="#38BDF8" stroke-opacity=".55"/><circle cx="19" cy="17" r="4.5" fill="#38BDF8"/><text x="31" y="22.5" font-size="15" fill="#E6EDF7">Windows 10 / 11</text></g><g transform="translate(246 306)"><rect width="92" height="34" rx="17" fill="#FB7A4B" fill-opacity=".10" stroke="#FB7A4B" stroke-opacity=".55"/><circle cx="19" cy="17" r="4.5" fill="#FB7A4B"/><text x="31" y="22.5" font-size="15" fill="#E6EDF7">Ubuntu</text></g><g transform="translate(348 306)"><rect width="125" height="34" rx="17" fill="#7FD858" fill-opacity=".10" stroke="#7FD858" stroke-opacity=".55"/><circle cx="19" cy="17" r="4.5" fill="#7FD858"/><text x="31" y="22.5" font-size="15" fill="#E6EDF7">Linux Mint</text></g><g transform="translate(483 306)"><rect width="92" height="34" rx="17" fill="#F2628F" fill-opacity=".10" stroke="#F2628F" stroke-opacity=".55"/><circle cx="19" cy="17" r="4.5" fill="#F2628F"/><text x="31" y="22.5" font-size="15" fill="#E6EDF7">Debian</text></g><g transform="translate(585 306)"><rect width="92" height="34" rx="17" fill="#6FA8F5" fill-opacity=".10" stroke="#6FA8F5" stroke-opacity=".55"/><circle cx="19" cy="17" r="4.5" fill="#6FA8F5"/><text x="31" y="22.5" font-size="15" fill="#E6EDF7">Fedora</text></g><g transform="translate(687 306)"><rect width="75" height="34" rx="17" fill="#7C9BFF" fill-opacity=".10" stroke="#7C9BFF" stroke-opacity=".55"/><circle cx="19" cy="17" r="4.5" fill="#7C9BFF"/><text x="31" y="22.5" font-size="15" fill="#E6EDF7">Kali</text></g><g transform="translate(772 306)"><rect width="75" height="34" rx="17" fill="#35C3F0" fill-opacity=".10" stroke="#35C3F0" stroke-opacity=".55"/><circle cx="19" cy="17" r="4.5" fill="#35C3F0"/><text x="31" y="22.5" font-size="15" fill="#E6EDF7">Arch</text></g>
-<g transform="translate(850 62)" fill="none" stroke="url(#brand)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
-<rect x="25" y="0" width="215" height="142" rx="13" fill="#0B1226"/><path d="M0 166h265l-13 22a10 10 0 0 1-9 5H22a10 10 0 0 1-9-5z" fill="#131B38"/>
-<path d="M88 95v17h89V95"/><path class="drop" d="M132.500 28v50m-21-20 21 21 21-21"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" role="img" aria-label="USB-Free OS Installer">
+<defs>
+<linearGradient id="brand" gradientUnits="userSpaceOnUse" x1="100" y1="60" x2="1100" y2="300"><stop offset="0" stop-color="#00E1FF"/><stop offset=".5" stop-color="#5F87FF"/><stop offset="1" stop-color="#C45CFF"/></linearGradient>
+<linearGradient id="title" gradientUnits="userSpaceOnUse" x1="600" y1="100" x2="870" y2="200"><stop offset="0" stop-color="#22D3EE"/><stop offset=".55" stop-color="#6C8CFF"/><stop offset="1" stop-color="#C45CFF"/></linearGradient>
+<radialGradient id="cyan"><stop offset="0" stop-color="#00C2FF" stop-opacity=".34"/><stop offset="1" stop-color="#00C2FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="violet"><stop offset="0" stop-color="#A24BFF" stop-opacity=".36"/><stop offset="1" stop-color="#A24BFF" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="420" rx="26"/></clipPath>
+</defs>
+<style>.d{animation:flow 1.6s infinite}.d1{animation-delay:.2s}.d2{animation-delay:.4s}.d3{animation-delay:.6s}@keyframes flow{0%,60%,100%{opacity:.25}30%{opacity:1}}@media (prefers-reduced-motion:reduce){.d{animation:none}}</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="420" fill="#070B18"/>
+<ellipse cx="170" cy="60" rx="430" ry="300" fill="url(#cyan)"/><ellipse cx="1040" cy="330" rx="470" ry="320" fill="url(#violet)"/>
+<g fill="none" stroke="#7F9BE0" stroke-opacity=".10"><circle cx="600" cy="172" r="250"/><circle cx="600" cy="172" r="350"/><circle cx="600" cy="172" r="450"/><circle cx="600" cy="172" r="560"/></g>
+<rect y="308" width="1200" height="112" fill="#0B1226" fill-opacity=".72"/><path d="M0 308h1200" stroke="url(#brand)" stroke-opacity=".55" stroke-width="1.500"/>
+</g>
+<circle class="d d0" cx="258" cy="172" r="4" fill="url(#brand)"/><circle class="d d1" cx="280" cy="172" r="4" fill="url(#brand)"/><circle class="d d2" cx="302" cy="172" r="4" fill="url(#brand)"/><circle class="d d3" cx="324" cy="172" r="4" fill="url(#brand)"/><circle class="d d0" cx="874" cy="172" r="4" fill="url(#brand)"/><circle class="d d1" cx="896" cy="172" r="4" fill="url(#brand)"/><circle class="d d2" cx="918" cy="172" r="4" fill="url(#brand)"/><circle class="d d3" cx="940" cy="172" r="4" fill="url(#brand)"/>
+<g transform="translate(165 172)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="6">
+<g stroke="#7485A8"><rect x="-27" y="-18" width="54" height="84" rx="12" fill="#0D1530"/><rect x="-18" y="-56" width="36" height="38" rx="3" fill="#0D1530"/><path d="M-7-41v8M7-41v8"/></g>
+<circle cy="5" r="80" stroke="#F87171" stroke-width="7"/><path d="M-56.500-51.500 56.500 61.500" stroke="#F87171" stroke-width="7"/></g>
+<text x="596" y="196" font-size="104" font-weight="800" text-anchor="middle" letter-spacing="1"><tspan fill="#F6F9FF">USB </tspan><tspan fill="url(#title)">FREE</tspan></text>
+<text x="608" y="250" font-size="28" font-weight="600" text-anchor="middle" letter-spacing="16" fill="#AFC0E2">OS INSTALLER</text>
+<g transform="translate(1035 172)" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#A78BFA"><rect x="-68" y="-58" width="136" height="90" rx="10" fill="#0D1530"/><path d="M-88 50H88l-9 15a7 7 0 0 1-6 3H-73a7 7 0 0 1-6-3z" fill="#151B3A"/></g>
+<path d="M-24-13-6 5 27-29" stroke="#4ADE80" stroke-width="9"/></g>
+<circle cx="216.0" cy="359" r="5" fill="#38BDF8"/><text x="230.0" y="365" font-size="17" font-weight="600" fill="#C9D4EA">Windows 10 / 11</text><circle cx="393.0" cy="359" r="5" fill="#FB7A4B"/><text x="407.0" y="365" font-size="17" font-weight="600" fill="#C9D4EA">Ubuntu</text><circle cx="502.0" cy="359" r="5" fill="#7FD858"/><text x="516.0" y="365" font-size="17" font-weight="600" fill="#C9D4EA">Linux Mint</text><circle cx="638.0" cy="359" r="5" fill="#F2628F"/><text x="652.0" y="365" font-size="17" font-weight="600" fill="#C9D4EA">Debian</text><circle cx="747.0" cy="359" r="5" fill="#6FA8F5"/><text x="761.0" y="365" font-size="17" font-weight="600" fill="#C9D4EA">Fedora</text><circle cx="855.0" cy="359" r="5" fill="#8B9DFF"/><text x="869.0" y="365" font-size="17" font-weight="600" fill="#C9D4EA">Kali</text><circle cx="938.0" cy="359" r="5" fill="#35C3F0"/><text x="952.0" y="365" font-size="17" font-weight="600" fill="#C9D4EA">Arch</text>
+<rect x="1.500" y="1.500" width="1197" height="417" rx="25" fill="none" stroke="url(#brand)" stroke-width="3"/>
+</svg>

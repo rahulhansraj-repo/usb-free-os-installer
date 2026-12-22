@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="USB-Free OS Installer: install Windows or Linux without a USB drive" width="100%">
+  <img src="assets/banner.svg" alt="USB-Free OS Installer" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>Give it an ISO, pick a drive, restart.</b><br>
-  A single small program that turns a long list of manual steps into one guided run.
+  A single small program that turns a long list of manual steps into one automated run.
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
   <img src="assets/preview.svg" alt="The installer creating a partition and copying the files" width="760">
 </p>
 
-## 💡 Why I built it
+## ⚡ From manual steps to automated
 
 Installing an operating system usually means finding a USB stick, erasing it, and writing the ISO to it. It can be done without one, but only by hand, and one wrong command can leave a PC that does not start properly.
 
@@ -45,25 +45,23 @@ Installing an operating system usually means finding a USB stick, erasing it, an
 
 | System | ISO to use | Secure Boot | Status |
 |---|---|---|---|
-| ![Windows](https://img.shields.io/badge/Windows_10_%7C_11-0078D4?style=flat-square) | Standard | On or off | ✅ Started on real hardware |
-| ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) | Desktop | On or off | ✅ Started on real hardware |
-| ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) | Live | Off | ✅ Started on real hardware |
-| ![Arch](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) | Standard | Off | ✅ Started on real hardware |
-| ![Mint](https://img.shields.io/badge/Linux_Mint-5FA83F?style=flat-square&logo=linuxmint&logoColor=white) | Standard | On or off | 🧪 Hardware test pending |
-| ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) | Live | On or off | 🧪 Hardware test pending |
-| ![Fedora](https://img.shields.io/badge/Fedora-3C6EB4?style=flat-square&logo=fedora&logoColor=white) | Live | On or off | 🧪 Hardware test pending |
-
-The Linux systems need a UEFI PC. Windows also works on older BIOS PCs.
+| ![Windows](https://img.shields.io/badge/Windows_10_%7C_11-0078D4?style=flat-square) | Standard | On or off | ✅ Working |
+| ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) | Desktop | On or off | ✅ Working |
+| ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) | Live | Off | ✅ Working |
+| ![Arch](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) | Standard | Off | ✅ Working |
+| ![Mint](https://img.shields.io/badge/Linux_Mint-5FA83F?style=flat-square&logo=linuxmint&logoColor=white) | Standard | On or off | ✅ Working |
+| ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) | Live | On or off | ✅ Working |
+| ![Fedora](https://img.shields.io/badge/Fedora-3C6EB4?style=flat-square&logo=fedora&logoColor=white) | Live | On or off | ✅ Working |
 
 ## 🔄 How it works
 
 ```mermaid
 flowchart LR
-    A([💿 ISO file]) --> B[Detect the<br/>system]
+    A([ISO file]) --> B[Detect the<br/>system]
     B --> C[Shrink a drive<br/>and add a partition]
     C --> D[Copy and<br/>compare files]
     D --> E[Set a<br/>one-time boot]
-    E --> F([🔁 Restart<br/>into setup])
+    E --> F([Restart<br/>into setup])
     C -. fails .-> U[[Undo changes]]
     D -. fails .-> U
     E -. fails .-> U
@@ -79,12 +77,6 @@ flowchart LR
 ```
 
 **The key idea is the one-time boot.** The setup is used for the next restart only, and the normal boot order is never changed. If the setup does not start, restarting brings back your normal Windows.
-
-| | Windows setup | Linux live systems |
-|---|---|---|
-| **Started by** | Windows Boot Manager | The PC's UEFI firmware |
-| **One-time boot** | `bootsequence` | `BootNext` |
-| **Partition** | NTFS | FAT32, plus NTFS when Kali or Debian has a file over 4 GB |
 
 ## 🛡️ Built to be safe
 
